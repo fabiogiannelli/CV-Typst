@@ -37,7 +37,7 @@ Bari (BA), 70122, Italy · (+39) 3663397167 · (+34) 644294690 · giannellifabio
 #section("Experience")
 
 #role("Lottomatica — Freelance Flutter Mobile Developer", "03/2026 – Today")[
-  Cross-platform Flutter development for Android/iOS applications in gaming services, payments, loyalty, notifications and customer-oriented flows. Supporting collaboration, requirements analysis, Jira/Agile alignment and implementation. Stack: MVVM, Widgets, Stateful/Stateless/Custom Widgets, BLoC, Cubit, Streams, Isolates, GetIt, Clean Architecture, REST, Dio, Firebase, Hive/SharedPreferences, responsive layouts, animations, navigation, platform channels, lifecycle management.
+  Cross-platform Flutter development for multi-flavor Android/iOS casino apps (Goldbet, Lottomatica, Planetwin365), covering game launch flows, WebView integrations, search, responsible-gaming alerts and customer-oriented journeys. Recently implemented advanced InAppWebView handling with injected JavaScript bridges, window.postMessage listeners and window.flutter_inappwebview.callHandler callbacks for provider close CTAs, modal dismissal, forced PDF opening and game lifecycle edge cases. Worked on GAD/Responsible Gaming compliance dialogs, Capecod game-switch flows, search results API/header integration, analytics reset and Jira-driven delivery. Stack: Flutter, Dart, BLoC/Cubit, InAppWebView, JavaScript injection, WebView postMessage, REST/Dio, Firebase Remote Config, SharedPreferences, platform channels, multi-flavor Android/iOS builds, responsive UI, navigation and lifecycle management.
 ]
 
 #role("Datamars / PetLink — Flutter Mobile Developer", "05/2026 – Today")[
@@ -95,7 +95,7 @@ Tech enthusiast with 4+ years of experience. Lived in Italy and Spain until 2024
 Flutter 5/5 · Android Studio 5/5 · GitLab 5/5 · Jira 5/5 · Scrum 5/5 · Figma 4/5 · NDK 4/5 · C++ 3/5 · Dexguard 4/5 · Bluetooth 4/5 · Compose 5/5 · KeyStore 4/5 · Bitrise/CI-CD 3/5
 
 #section("Tech Stack")
-Java · Java EE · Kotlin · Android · XML · Compose · MVVM · Clean Architecture · Flutter · Dart · Swift · UIKit · SwiftUI · AWS Lambda · Kinesis · DynamoDB · Spring · Spring Boot · Fastlane · Jenkins · Docker · React · Angular · Vue · Dio · Firebase · Hive · SQLite · Room · Core Data · Realm
+Java · Java EE · Kotlin · Android · XML · Compose · MVVM · Clean Architecture · Flutter · Dart · InAppWebView · JavaScript injection · WebView postMessage · Swift · UIKit · SwiftUI · AWS Lambda · Kinesis · DynamoDB · Spring · Spring Boot · Fastlane · Jenkins · Docker · React · Angular · Vue · Dio · Firebase · Hive · SQLite · Room · Core Data · Realm
 
 #section("Patterns")
 MVVM · MVC · MVI · MVVM with Coordinator · Martin Clean Architecture · BLoC · Cubit · Provider · Riverpod
