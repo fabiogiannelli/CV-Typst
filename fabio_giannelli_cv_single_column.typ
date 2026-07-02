@@ -40,6 +40,10 @@ Bari (BA), 70122, Italy · (+39) 3663397167 · (+34) 644294690 · giannellifabio
   Cross-platform Flutter development for Android/iOS applications in gaming services, payments, loyalty, notifications and customer-oriented flows. Supporting collaboration, requirements analysis, Jira/Agile alignment and implementation. Stack: MVVM, Widgets, Stateful/Stateless/Custom Widgets, BLoC, Cubit, Streams, Isolates, GetIt, Clean Architecture, REST, Dio, Firebase, Hive/SharedPreferences, responsive layouts, animations, navigation, platform channels, lifecycle management.
 ]
 
+#role("Datamars / PetLink — Flutter Mobile Developer", "05/2026 – Today")[
+  Cross-platform Flutter development for PetLink mobile app, focused on owner and pet profile flows, lost-and-found reporting, push notifications, release management and store/test distribution support. Stack: Flutter, Dart, Riverpod, Clean Architecture, REST APIs, Dio, Firebase, GoRouter, native Android/iOS integrations, platform channels, Figma, Jira and GitHub Actions.
+]
+
 #role("Intimissimi / Calzedonia / Tezenis — Senior Android/iOS, Deloitte", "09/2025 – 03/2026")[
   Native Android mostly and iOS development for Oniverse ecommerce apps: purchases, returns, fidelity plans and customer features. UAT/task filtering on Jira and YouTrack, requirements alignment. Stack: Kotlin, Compose, MVVM with Jetpack, Ktor Client, Koin, Clean Architecture; SwiftUI with HStack, VStack, ZStack, ForEach, DatePicker and Custom Context Menu.
 ]
