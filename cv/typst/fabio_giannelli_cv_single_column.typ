@@ -7,7 +7,6 @@
 #let body-size = 6.35pt
 #let section-title-size = 7.2pt
 #let role-title-size = 6.75pt
-#let role-date-size = 5.85pt
 
 #let accent = rgb("24536a")
 #let muted = rgb("666666")
@@ -21,8 +20,8 @@
 
 #let role(title, date, body) = {
   text(size: role-title-size, weight: "bold")[#title]
-  h(1fr)
-  text(size: role-date-size, fill: muted)[#date]
+  h(0.45em)
+  text(size: role-title-size, weight: "regular")[#date]
   v(-0.12em)
   body
   v(0.12em)
@@ -89,7 +88,7 @@ Bari (BA), 70122, Italy · (+39) 3663397167 · (+34) 644294690 · giannellifabio
 ]
 
 #section("About")
-Tech enthusiast with 4+ years of experience. Lived in Italy and Spain until 2024, improving English and learning Spanish. Currently based in Italy.
+Tech enthusiast with 6+ years of experience. Lived in Italy and Spain until 2024, improving English and learning Spanish. Currently based in Italy.
 
 #section("Core Skills")
 Flutter 5/5 · Android Studio 5/5 · GitLab 5/5 · Jira 5/5 · Scrum 5/5 · Figma 4/5 · NDK 4/5 · C++ 3/5 · Dexguard 4/5 · Bluetooth 4/5 · Compose 5/5 · KeyStore 4/5 · Bitrise/CI-CD 3/5

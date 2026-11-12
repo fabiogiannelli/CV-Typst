@@ -1,0 +1,6 @@
+# dati personali e registro invii
+recruiting/contacts.csv
+recruiting/sent_log.csv
+.DS_Store
+__pycache__/
+*.pyc
