@@ -1,0 +1,97 @@
+#!/bin/sh
+
+set -eu
+
+usage() {
+  cat <<'EOT'
+Uso:
+  cv --cover-letter --company "Nome Azienda" [--language it|en] [--output percorso.pdf]
+  cv --help
+
+Genera la cover letter in PDF con il nome dell'azienda al posto del placeholder.
+  --cover-letter       genera la cover letter (opzionale: è l'unica modalità)
+  --company, -c        nome dell'azienda (obbligatorio; --company-name è un alias)
+  --language, -l       it (predefinita) oppure en
+  --output, -o         percorso del PDF; se omesso, viene creato nella cartella corrente
+EOT
+}
+
+company_name=""
+output=""
+language="it"
+
+while [ "$#" -gt 0 ]; do
+  case "$1" in
+    --cover-letter)
+      shift
+      ;;
+    --company|--company-name|-c)
+      [ "$#" -ge 2 ] || { echo "Errore: manca il valore di $1." >&2; exit 2; }
+      company_name=$2
+      shift 2
+      ;;
+    --language|--lang|-l)
+      [ "$#" -ge 2 ] || { echo "Errore: manca il valore di $1." >&2; exit 2; }
+      language=$2
+      shift 2
+      ;;
+    --output|-o)
+      [ "$#" -ge 2 ] || { echo "Errore: manca il valore di $1." >&2; exit 2; }
+      output=$2
+      shift 2
+      ;;
+    --help|-h)
+      usage
+      exit 0
+      ;;
+    *)
+      echo "Errore: argomento sconosciuto: $1" >&2
+      usage >&2
+      exit 2
+      ;;
+  esac
+done
+
+if [ -z "$company_name" ]; then
+  echo "Errore: --company è obbligatorio." >&2
+  usage >&2
+  exit 2
+fi
+
+if ! command -v typst >/dev/null 2>&1; then
+  echo "Errore: Typst non è installato o non è disponibile nel PATH." >&2
+  echo "Su macOS puoi installarlo con: brew install typst" >&2
+  exit 127
+fi
+
+# Risolve anche il collegamento simbolico installato in ~/.local/bin/cv.
+script_path=$0
+while [ -L "$script_path" ]; do
+  link_target=$(readlink "$script_path")
+  case "$link_target" in
+    /*) script_path=$link_target ;;
+    *) script_path=$(dirname "$script_path")/$link_target ;;
+  esac
+done
+project_dir=$(CDPATH= cd -- "$(dirname "$script_path")/.." && pwd)
+
+case "$language" in
+  it) template="$project_dir/cover-letter/fabio_giannelli_cover_letter_it.typ" ;;
+  en) template="$project_dir/cover-letter/fabio_giannelli_cover_letter.typ" ;;
+  *) echo "Errore: lingua non supportata: $language (usa it oppure en)." >&2; exit 2 ;;
+esac
+
+if [ -z "$output" ]; then
+  safe_name=$(printf '%s' "$company_name" | tr '[:space:]/:' '_' | tr -cd '[:alnum:]_.-')
+  [ -n "$safe_name" ] || safe_name="azienda"
+  output="$PWD/fabio_giannelli_cover_letter_${safe_name}.pdf"
+fi
+
+case "$output" in
+  /*) ;;
+  *) output="$PWD/$output" ;;
+esac
+
+mkdir -p "$(dirname "$output")"
+typst compile --font-path "$(dirname "$template")/fonts" --input "company-name=$company_name" "$template" "$output"
+printf 'Cover letter creata: %s\n' "$output"

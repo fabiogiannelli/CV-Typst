@@ -1,0 +1,19 @@
+Subject: Sviluppatore Mobile (Flutter / Android / iOS) – Fabio Giannelli
+---
+{greeting},
+
+mi chiamo Fabio Giannelli e sono uno sviluppatore mobile con oltre sei anni di esperienza su Flutter, Android (Kotlin e Compose) e iOS (Swift e SwiftUI). Vivo a Bari e sono disponibile anche a lavorare da remoto.
+
+Di recente ho lavorato su applicazioni per Lottomatica/Goldbet (Flutter multi-flavor, integrazione di WebView e bridge JavaScript), Datamars/PetLink, Oniverse (Intimissimi, Calzedonia) e Amplifon; in passato ho guidato come tech lead team internazionali per Stellantis.
+
+Se presso {company} è aperta una posizione in ambito mobile, o se ne avete una presso i vostri clienti, vi allego il mio CV: sarò lieto di fissare una breve chiamata per conoscerci.
+
+Potete trovare il mio portfolio e il mio profilo professionale qui:
+Portfolio: https://fabiogiannelli.dev
+LinkedIn: https://linkedin.com/in/fabiogiannelli
+
+Vi ringrazio per l'attenzione e vi auguro una buona giornata.
+
+Cordiali saluti,
+Fabio Giannelli
+(+39) 366 339 7167

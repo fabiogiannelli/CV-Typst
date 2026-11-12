@@ -1,0 +1,16 @@
+Subject: Mobile Developer (Flutter / Android / iOS) – Fabio Giannelli
+---
+{greeting},
+
+I'm Fabio Giannelli, a mobile developer with 6+ years of experience in Flutter, Android (Kotlin/Compose) and iOS (Swift/SwiftUI), living in Bari (Italy) and open to remote roles.
+
+Recently I've worked on apps for Lottomatica/Goldbet (multi-flavor Flutter, WebView/JS bridges), Datamars/PetLink, Oniverse (Intimissimi, Calzedonia) and Amplifon, and previously led international native teams at Stellantis.
+
+If {company} or one of your clients has an open mobile role, my CV is attached and I'd be glad to have a call.
+
+Portfolio: https://fabiogiannelli.dev
+LinkedIn: https://linkedin.com/in/fabiogiannelli
+
+Best regards,
+Fabio Giannelli
+(+39) 366 339 7167
